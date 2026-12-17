@@ -1,7 +1,5 @@
 # Data Analytics Portfolio
 
-SQL, Power BI and Excel projects by **Azmarah Rizvi**, a data analyst based in Dubai.
-
 Each project starts from raw data and ends with something a business user can act on: cleaned datasets, answers to management questions, and interactive dashboards with clear KPIs.
 
 **Skills shown:** SQL (joins, CTEs, window functions, CASE, data cleaning) · Power BI (Power Query, DAX, data modelling, parameters) · Excel · KPI design · business insights
